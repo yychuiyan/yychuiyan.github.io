@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <defs>
+    <marker id="a-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#3b82f6"/>
+    </marker>
+    <marker id="a-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e67e22"/>
+    </marker>
+    <marker id="a-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#16a34a"/>
+    </marker>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .m { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="620" fill="#ffffff"/>
+
+  <text x="500" y="46" text-anchor="middle" class="t" font-size="22" font-weight="700" fill="#2c2416">三种连接算法，优化器在选什么？</text>
+  <text x="500" y="73" text-anchor="middle" class="t" font-size="13" fill="#8a7b66">同样是 JOIN，底层可能是三种完全不同的做法</text>
+
+  <!-- Nested Loop -->
+  <rect x="30" y="105" width="300" height="430" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <circle cx="60" cy="136" r="14" fill="#3b82f6"/>
+  <text x="60" y="141" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#ffffff">1</text>
+  <text x="84" y="142" class="t" font-size="16" font-weight="700" fill="#2c2416">Nested Loop</text>
+  <text x="54" y="166" class="t" font-size="12" fill="#8a7b66">嵌套循环：逐行查索引</text>
+
+  <rect x="52" y="200" width="84" height="82" rx="8" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="94" y="220" text-anchor="middle" class="m" font-size="11" fill="#3b82f6">表 A</text>
+  <line x1="64" y1="232" x2="124" y2="232" stroke="#bfdbfe"/>
+  <line x1="64" y1="250" x2="124" y2="250" stroke="#bfdbfe"/>
+  <line x1="64" y1="268" x2="124" y2="268" stroke="#bfdbfe"/>
+  <line x1="140" y1="240" x2="172" y2="240" stroke="#3b82f6" stroke-width="1.5" marker-end="url(#a-blue)"/>
+  <rect x="178" y="210" width="112" height="60" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="234" y="234" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#2c2416">B 的索引</text>
+  <text x="234" y="254" text-anchor="middle" class="m" font-size="11" fill="#8a7b66">O(log n)</text>
+  <text x="54" y="320" class="t" font-size="11.5" fill="#8a7b66">A 的每一行，都去 B 的索引里找一次</text>
+
+  <text x="54" y="372" class="t" font-size="12" font-weight="700" fill="#3b82f6">适合</text>
+  <text x="54" y="394" class="t" font-size="11.5" fill="#2c2416">驱动表结果集小</text>
+  <text x="54" y="414" class="t" font-size="11.5" fill="#2c2416">被驱动表连接列有索引</text>
+  <rect x="54" y="448" width="76" height="24" rx="12" fill="#eff6ff"/>
+  <text x="92" y="464" text-anchor="middle" class="t" font-size="11" fill="#3b82f6">索引</text>
+  <rect x="140" y="448" width="76" height="24" rx="12" fill="#eff6ff"/>
+  <text x="178" y="464" text-anchor="middle" class="t" font-size="11" fill="#3b82f6">小结果集</text>
+
+  <!-- Hash Join -->
+  <rect x="350" y="105" width="300" height="430" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <circle cx="380" cy="136" r="14" fill="#e67e22"/>
+  <text x="380" y="141" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#ffffff">2</text>
+  <text x="404" y="142" class="t" font-size="16" font-weight="700" fill="#2c2416">Hash Join</text>
+  <text x="374" y="166" class="t" font-size="12" fill="#8a7b66">哈希连接：先建表，再探测</text>
+
+  <rect x="374" y="205" width="70" height="42" rx="8" fill="#fff6ea" stroke="#e67e22"/>
+  <text x="409" y="231" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#8a5a2b">小表</text>
+  <line x1="448" y1="226" x2="476" y2="226" stroke="#e67e22" stroke-width="1.5" marker-end="url(#a-orange)"/>
+  <rect x="482" y="190" width="120" height="86" rx="8" fill="#ffffff" stroke="#e67e22" stroke-width="1.5"/>
+  <text x="542" y="210" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#2c2416">哈希表</text>
+  <line x1="494" y1="222" x2="590" y2="222" stroke="#fde3c8"/>
+  <line x1="494" y1="240" x2="590" y2="240" stroke="#fde3c8"/>
+  <line x1="494" y1="258" x2="590" y2="258" stroke="#fde3c8"/>
+  <text x="500" y="236" class="m" font-size="10" fill="#a08968">h(k)</text>
+  <text x="500" y="254" class="m" font-size="10" fill="#a08968">h(k)</text>
+  <text x="500" y="272" class="m" font-size="10" fill="#a08968">h(k)</text>
+
+  <rect x="374" y="310" width="70" height="42" rx="8" fill="#fff6ea" stroke="#e67e22"/>
+  <text x="409" y="336" text-anchor="middle" class="t" font-size="11.5" font-weight="700" fill="#8a5a2b">大表</text>
+  <line x1="448" y1="330" x2="500" y2="290" stroke="#e67e22" stroke-width="1.5" marker-end="url(#a-orange)"/>
+  <text x="460" y="316" class="t" font-size="10.5" fill="#a08968">探测</text>
+  <text x="374" y="380" class="t" font-size="11.5" fill="#8a7b66">小表建哈希表，大表逐行探测</text>
+
+  <text x="374" y="412" class="t" font-size="12" font-weight="700" fill="#e67e22">适合</text>
+  <text x="374" y="434" class="t" font-size="11.5" fill="#2c2416">大表等值连接</text>
+  <text x="374" y="454" class="t" font-size="11.5" fill="#2c2416">没有合适索引</text>
+  <rect x="374" y="478" width="76" height="24" rx="12" fill="#fff6ea"/>
+  <text x="412" y="494" text-anchor="middle" class="t" font-size="11" fill="#b5651d">等值</text>
+  <rect x="460" y="478" width="76" height="24" rx="12" fill="#fff6ea"/>
+  <text x="498" y="494" text-anchor="middle" class="t" font-size="11" fill="#b5651d">内存</text>
+
+  <!-- Sort Merge -->
+  <rect x="670" y="105" width="300" height="430" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <circle cx="700" cy="136" r="14" fill="#16a34a"/>
+  <text x="700" y="141" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#ffffff">3</text>
+  <text x="724" y="142" class="t" font-size="16" font-weight="700" fill="#2c2416">Sort-Merge</text>
+  <text x="694" y="166" class="t" font-size="12" fill="#8a7b66">排序合并：像拉链一样对齐</text>
+
+  <rect x="694" y="196" width="52" height="86" rx="6" fill="#effaf2" stroke="#16a34a"/>
+  <text x="720" y="214" text-anchor="middle" class="m" font-size="10" fill="#16a34a">A</text>
+  <text x="720" y="236" text-anchor="middle" class="m" font-size="11" fill="#2c2416">1</text>
+  <text x="720" y="254" text-anchor="middle" class="m" font-size="11" fill="#2c2416">2</text>
+  <text x="720" y="272" text-anchor="middle" class="m" font-size="11" fill="#2c2416">4</text>
+  <rect x="770" y="196" width="52" height="86" rx="6" fill="#effaf2" stroke="#16a34a"/>
+  <text x="796" y="214" text-anchor="middle" class="m" font-size="10" fill="#16a34a">B</text>
+  <text x="796" y="236" text-anchor="middle" class="m" font-size="11" fill="#2c2416">2</text>
+  <text x="796" y="254" text-anchor="middle" class="m" font-size="11" fill="#2c2416">3</text>
+  <text x="796" y="272" text-anchor="middle" class="m" font-size="11" fill="#2c2416">5</text>
+  <line x1="746" y1="300" x2="746" y2="322" stroke="#16a34a" stroke-width="1.5" marker-end="url(#a-green)"/>
+  <line x1="796" y1="300" x2="796" y2="322" stroke="#16a34a" stroke-width="1.5" marker-end="url(#a-green)"/>
+  <rect x="694" y="328" width="160" height="34" rx="6" fill="#ffffff" stroke="#16a34a"/>
+  <text x="774" y="350" text-anchor="middle" class="m" font-size="11" fill="#2c2416">1 2 2 3 4 5</text>
+  <text x="694" y="386" class="t" font-size="11.5" fill="#8a7b66">两边先排序，再顺序合并</text>
+
+  <text x="694" y="418" class="t" font-size="12" font-weight="700" fill="#16a34a">适合</text>
+  <text x="694" y="440" class="t" font-size="11.5" fill="#2c2416">两边已按连接列排序</text>
+  <text x="694" y="460" class="t" font-size="11.5" fill="#2c2416">非等值连接</text>
+  <rect x="694" y="484" width="76" height="24" rx="12" fill="#effaf2"/>
+  <text x="732" y="500" text-anchor="middle" class="t" font-size="11" fill="#16a34a">排序</text>
+  <rect x="780" y="484" width="76" height="24" rx="12" fill="#effaf2"/>
+  <text x="818" y="500" text-anchor="middle" class="t" font-size="11" fill="#16a34a">合并</text>
+
+  <text x="500" y="585" text-anchor="middle" class="t" font-size="13" fill="#8a5a2b">MySQL 8.0.18+ 才有 Hash Join；Oracle 和 SQL Server 早就支持这三种</text>
+</svg>

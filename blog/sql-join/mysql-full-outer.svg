@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="660" viewBox="0 0 1000 660">
+  <defs>
+    <marker id="arrow-down" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b5651d"/>
+    </marker>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .m { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="660" fill="#ffffff"/>
+
+  <text x="500" y="46" text-anchor="middle" class="t" font-size="22" font-weight="700" fill="#2c2416">MySQL 没有 FULL OUTER JOIN，怎么拼出来？</text>
+  <text x="500" y="73" text-anchor="middle" class="t" font-size="13" fill="#8a7b66">两步：先左连接，再补上右表里没匹配上的行</text>
+
+  <!-- ① 左连接 -->
+  <rect x="40" y="105" width="400" height="230" rx="14" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="64" y="140" class="t" font-size="16" font-weight="700" fill="#2c2416">① 左连接：保留全部员工</text>
+  <text x="64" y="166" class="m" font-size="11.5" fill="#3b82f6">employees LEFT JOIN departments</text>
+  <text x="64" y="196" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <text x="220" y="196" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <line x1="40" y1="206" x2="440" y2="206" stroke="#eee2d2"/>
+  <text x="64" y="232" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="220" y="232" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="64" y="260" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="220" y="260" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="64" y="288" class="t" font-size="13" fill="#2c2416">王五</text>
+  <text x="220" y="288" class="t" font-size="13" fill="#2c2416">测试部</text>
+  <text x="64" y="316" class="t" font-size="13" fill="#2c2416">赵六</text>
+  <text x="220" y="316" class="t" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+
+  <!-- ② 补右表 -->
+  <rect x="560" y="105" width="400" height="230" rx="14" fill="#ffffff" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="584" y="140" class="t" font-size="16" font-weight="700" fill="#2c2416">② 补上没匹配的部门</text>
+  <text x="584" y="166" class="m" font-size="11.5" fill="#16a34a">WHERE NOT EXISTS (...)</text>
+  <text x="584" y="196" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <text x="740" y="196" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <line x1="560" y1="206" x2="960" y2="206" stroke="#eee2d2"/>
+  <text x="584" y="232" class="m" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+  <text x="740" y="232" class="t" font-size="13" fill="#2c2416">运维部</text>
+  <text x="584" y="282" class="t" font-size="12" fill="#a08968">右表里「找不到员工」的部门，</text>
+  <text x="584" y="304" class="t" font-size="12" fill="#a08968">员工列统一补 NULL。</text>
+
+  <text x="500" y="245" text-anchor="middle" class="t" font-size="34" font-weight="700" fill="#b5651d">+</text>
+
+  <!-- 合并箭头 -->
+  <line x1="500" y1="345" x2="500" y2="378" stroke="#b5651d" stroke-width="2" marker-end="url(#arrow-down)"/>
+  <text x="516" y="370" class="m" font-size="12" fill="#b5651d">UNION ALL</text>
+
+  <!-- ③ 结果 -->
+  <rect x="230" y="385" width="540" height="225" rx="14" fill="#ffffff" stroke="#8e44ad" stroke-width="1.5"/>
+  <text x="254" y="418" class="t" font-size="16" font-weight="700" fill="#2c2416">③ 拼起来 = FULL OUTER JOIN 的效果</text>
+  <text x="260" y="450" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <text x="470" y="450" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <line x1="230" y1="460" x2="770" y2="460" stroke="#eee2d2"/>
+  <text x="260" y="484" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="470" y="484" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="260" y="512" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="470" y="512" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="260" y="540" class="t" font-size="13" fill="#2c2416">王五</text>
+  <text x="470" y="540" class="t" font-size="13" fill="#2c2416">测试部</text>
+  <text x="260" y="568" class="t" font-size="13" fill="#2c2416">赵六</text>
+  <text x="470" y="568" class="t" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+  <rect x="244" y="580" width="512" height="24" rx="6" fill="#e8f5ec"/>
+  <text x="260" y="597" class="m" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+  <text x="470" y="597" class="t" font-size="13" fill="#2c2416">运维部</text>
+
+  <text x="500" y="642" text-anchor="middle" class="t" font-size="12" fill="#a08968">蓝色部分负责「左表全留」，绿色部分负责「右表漏掉的行」，合起来就是全外连接</text>
+</svg>

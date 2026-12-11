@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e67e22"/>
+    </marker>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .m { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="900" height="640" fill="#ffffff"/>
+
+  <text x="450" y="48" text-anchor="middle" class="t" font-size="22" font-weight="700" fill="#2c2416">关联查询到底在干什么？</text>
+  <text x="450" y="76" text-anchor="middle" class="t" font-size="13" fill="#8a7b66">用共同的字段，把两张表的行拼成一行</text>
+
+  <!-- 员工表 -->
+  <rect x="40" y="120" width="340" height="224" rx="14" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <path d="M54 120 h312 a14 14 0 0 1 14 14 v32 h-340 v-32 a14 14 0 0 1 14-14 z" fill="#fdf3e7"/>
+  <text x="60" y="150" class="t" font-size="16" font-weight="700" fill="#2c2416">employees · 员工表</text>
+  <rect x="262" y="166" width="118" height="178" fill="#fff6ea"/>
+  <text x="60" y="189" class="m" font-size="12" fill="#8a7b66">emp_id</text>
+  <text x="150" y="189" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <text x="280" y="189" class="m" font-size="12" fill="#b5651d">dept_id</text>
+  <line x1="40" y1="200" x2="380" y2="200" stroke="#eee2d2"/>
+  <text x="60" y="225" class="m" font-size="13" fill="#2c2416">1</text>
+  <text x="150" y="225" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="280" y="225" class="m" font-size="13" fill="#b5651d">1</text>
+  <text x="60" y="257" class="m" font-size="13" fill="#2c2416">2</text>
+  <text x="150" y="257" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="280" y="257" class="m" font-size="13" fill="#b5651d">1</text>
+  <text x="60" y="289" class="m" font-size="13" fill="#2c2416">3</text>
+  <text x="150" y="289" class="t" font-size="13" fill="#2c2416">王五</text>
+  <text x="280" y="289" class="m" font-size="13" fill="#b5651d">2</text>
+  <text x="60" y="321" class="m" font-size="13" fill="#2c2416">4</text>
+  <text x="150" y="321" class="t" font-size="13" fill="#2c2416">赵六</text>
+  <text x="280" y="321" class="m" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+  <text x="200" y="372" text-anchor="middle" class="t" font-size="12" fill="#a08968">左表：员工</text>
+
+  <!-- 部门表 -->
+  <rect x="520" y="120" width="340" height="194" rx="14" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <path d="M534 120 h312 a14 14 0 0 1 14 14 v32 h-340 v-32 a14 14 0 0 1 14-14 z" fill="#fdf3e7"/>
+  <text x="540" y="150" class="t" font-size="16" font-weight="700" fill="#2c2416">departments · 部门表</text>
+  <rect x="542" y="166" width="100" height="148" fill="#fff6ea"/>
+  <text x="560" y="189" class="m" font-size="12" fill="#b5651d">dept_id</text>
+  <text x="660" y="189" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <line x1="520" y1="200" x2="860" y2="200" stroke="#eee2d2"/>
+  <text x="560" y="225" class="m" font-size="13" fill="#b5651d">1</text>
+  <text x="660" y="225" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="560" y="257" class="m" font-size="13" fill="#b5651d">2</text>
+  <text x="660" y="257" class="t" font-size="13" fill="#2c2416">测试部</text>
+  <text x="560" y="289" class="m" font-size="13" fill="#b5651d">3</text>
+  <text x="660" y="289" class="t" font-size="13" fill="#2c2416">运维部</text>
+  <text x="690" y="372" text-anchor="middle" class="t" font-size="12" fill="#a08968">右表：部门</text>
+
+  <!-- 匹配关系 -->
+  <line x1="384" y1="240" x2="516" y2="240" stroke="#e67e22" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <text x="450" y="226" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#e67e22">按 dept_id 匹配</text>
+  <text x="450" y="262" text-anchor="middle" class="m" font-size="11" fill="#a08968">1 = 1，2 = 2 …</text>
+
+  <!-- 结果表 -->
+  <rect x="200" y="400" width="500" height="208" rx="14" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <path d="M214 400 h472 a14 14 0 0 1 14 14 v32 h-500 v-32 a14 14 0 0 1 14-14 z" fill="#fdf3e7"/>
+  <text x="220" y="430" class="t" font-size="16" font-weight="700" fill="#2c2416">查询结果：员工 + 部门</text>
+  <text x="230" y="468" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <text x="410" y="468" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <line x1="200" y1="478" x2="700" y2="478" stroke="#eee2d2"/>
+  <text x="230" y="506" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="410" y="506" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="230" y="536" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="410" y="536" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="230" y="566" class="t" font-size="13" fill="#2c2416">王五</text>
+  <text x="410" y="566" class="t" font-size="13" fill="#2c2416">测试部</text>
+  <rect x="214" y="578" width="472" height="24" rx="6" fill="#fff6ea"/>
+  <text x="230" y="595" class="t" font-size="13" fill="#2c2416">赵六</text>
+  <text x="410" y="595" class="t" font-size="13" font-style="italic" fill="#a08968">NULL（没有部门）</text>
+
+  <text x="450" y="632" text-anchor="middle" class="t" font-size="12" fill="#a08968">对不上的行是保留还是丢弃，就是不同 JOIN 的区别</text>
+</svg>
