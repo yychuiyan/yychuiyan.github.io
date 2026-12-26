@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="cicd-devops-title cicd-devops-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="cicd-devops-title">持续集成、持续交付与 DevOps：从提交到线上反馈形成闭环</title>
+  <desc id="cicd-devops-desc">计划、编码提交、自动构建、自动化测试、灰度发布和监控反馈形成持续循环，每次变更都经过质量门禁并能回到下一轮计划。</desc>
+  <defs>
+    <marker id="cicd-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="cicd-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="cicd-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">DELIVERY MODEL · CI / CD / DEVOPS</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">持续交付闭环：每次提交都可验证、可发布、可观察</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">CI 负责频繁集成与自动验证；CD 负责让通过门禁的版本具备可发布能力；DevOps 把线上反馈带回下一轮。</text>
+
+  <!-- Closed delivery flow -->
+  <line x1="350" y1="208" x2="470" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+  <line x1="730" y1="208" x2="850" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+  <line x1="990" y1="246" x2="990" y2="472" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+  <line x1="870" y1="510" x2="730" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+  <line x1="470" y1="510" x2="350" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+  <line x1="220" y1="472" x2="220" y2="246" stroke="#7a6850" stroke-width="1.8" marker-end="url(#cicd-arrow)"/>
+
+  <!-- Feedback hub -->
+  <rect x="470" y="314" width="260" height="102" rx="10" fill="#2c2416"/>
+  <text x="600" y="350" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">持续反馈</text>
+  <text x="600" y="374" fill="#e7dccb" font-size="12" text-anchor="middle">质量门禁 · 可观测性 · 快速恢复</text>
+  <text x="600" y="397" fill="#c7b9a4" font-size="11" text-anchor="middle">构建失败、发布异常、线上问题都会回到团队</text>
+
+  <!-- Top row -->
+  <g>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="220" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">计划与需求</text>
+    <text x="220" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">验收标准与风险进入待办</text>
+  </g>
+  <g>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">编码与提交</text>
+    <text x="600" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">小批量合入主干与代码评审</text>
+  </g>
+  <g>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">自动构建</text>
+    <text x="980" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">编译、制品、版本与可追溯信息</text>
+  </g>
+
+  <!-- Bottom row, right to left -->
+  <g>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">自动化测试</text>
+    <text x="980" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">单元、集成、接口、回归门禁</text>
+  </g>
+  <g>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">部署与灰度</text>
+    <text x="600" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">候选版本、灰度、可回滚</text>
+  </g>
+  <g>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="220" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">监控与反馈</text>
+    <text x="220" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">指标、日志、告警与用户反馈</text>
+  </g>
+
+  <rect x="72" y="610" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="643" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">持续测试不等于只跑自动化：流水线负责快速回归，探索与人工判断负责发现脚本之外的风险。</text>
+</svg>

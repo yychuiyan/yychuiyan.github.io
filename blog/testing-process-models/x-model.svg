@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="x-model-title x-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="x-model-title">X 模型：把开发和测试拆成小增量持续集成</title>
+  <desc id="x-model-desc">需求与设计切片、代码小增量、持续集成、分层测试和验收测试围绕同一个增量循环协作，每次集成都完成构建与验证。</desc>
+  <defs>
+    <marker id="x-model-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="x-model-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="x-model-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · X</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">X 模型：把一个完整周期拆成多个小增量</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">每次只改变一小块，但每次都要完成开发、集成、测试和可交付验证。</text>
+
+  <!-- Four orthogonal arms around the integration gate -->
+  <path d="M190 250 V340 Q190 348 198 348 H490" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#x-model-arrow)"/>
+  <path d="M190 478 V388 Q190 380 198 380 H490" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#x-model-arrow)"/>
+  <path d="M710 348 H780 Q788 348 788 340 V219 Q788 211 796 211 H900" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#x-model-arrow)"/>
+  <path d="M710 380 H780 Q788 380 788 388 V510 Q788 518 796 518 H900" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#x-model-arrow)"/>
+
+  <!-- Requirement slice -->
+  <g>
+    <rect x="80" y="172" width="220" height="78" rx="8" fill="#ffffff"/>
+    <rect x="80" y="172" width="220" height="78" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="190" y="202" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">需求与设计切片</text>
+    <text x="190" y="226" fill="#6b5a43" font-size="12" text-anchor="middle">同步定义验收场景</text>
+  </g>
+
+  <!-- Acceptance -->
+  <g>
+    <rect x="900" y="172" width="220" height="78" rx="8" fill="#ffffff"/>
+    <rect x="900" y="172" width="220" height="78" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="1010" y="202" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">验收测试</text>
+    <text x="1010" y="226" fill="#6b5a43" font-size="12" text-anchor="middle">确认增量价值</text>
+  </g>
+
+  <!-- Code increment -->
+  <g>
+    <rect x="80" y="478" width="220" height="78" rx="8" fill="#ffffff"/>
+    <rect x="80" y="478" width="220" height="78" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="190" y="508" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">代码小增量</text>
+    <text x="190" y="532" fill="#6b5a43" font-size="12" text-anchor="middle">可独立构建与回滚</text>
+  </g>
+
+  <!-- Layered tests -->
+  <g>
+    <rect x="900" y="478" width="220" height="78" rx="8" fill="#ffffff"/>
+    <rect x="900" y="478" width="220" height="78" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="1010" y="508" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">分层测试</text>
+    <text x="1010" y="532" fill="#6b5a43" font-size="12" text-anchor="middle">单元 · 集成 · 系统</text>
+  </g>
+
+  <!-- Integration gate -->
+  <g>
+    <rect x="490" y="318" width="220" height="84" rx="8" fill="#ffffff"/>
+    <rect x="490" y="318" width="220" height="84" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="600" y="350" fill="#2c2416" font-size="18" font-weight="600" text-anchor="middle">持续集成</text>
+    <text x="600" y="375" fill="#6b5a43" font-size="12" text-anchor="middle">每次合入都自动构建与验证</text>
+  </g>
+
+  <!-- Delivery strip -->
+  <rect x="72" y="612" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="645" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">小步开发  →  持续集成  →  分层验证  →  可交付增量  →  下一轮</text>
+</svg>

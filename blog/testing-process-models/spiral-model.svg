@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="spiral-model-title spiral-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="spiral-model-title">螺旋模型：每一轮都围绕风险逐步推进</title>
+  <desc id="spiral-model-desc">确定目标、识别风险、评估方案、开发原型、验证评审和规划下一轮形成循环，每轮都验证并降低关键风险。</desc>
+  <defs>
+    <marker id="spiral-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="spiral-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="spiral-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · SPIRAL</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">螺旋模型：不先做完，而是每一轮先处理最大风险</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">每绕一圈，目标更清楚、原型更完整、关键风险更低，再决定是否继续投入。</text>
+
+  <!-- Loop flow -->
+  <line x1="350" y1="208" x2="470" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+  <line x1="730" y1="208" x2="850" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+  <line x1="970" y1="246" x2="970" y2="472" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+  <line x1="850" y1="510" x2="730" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+  <line x1="470" y1="510" x2="350" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+  <line x1="220" y1="472" x2="220" y2="246" stroke="#7a6850" stroke-width="1.8" marker-end="url(#spiral-arrow)"/>
+
+  <!-- Hub -->
+  <rect x="476" y="312" width="248" height="104" rx="10" fill="#2c2416"/>
+  <text x="600" y="350" fill="#ffffff" font-size="18" font-weight="600" text-anchor="middle">风险分析</text>
+  <text x="600" y="374" fill="#e7dccb" font-size="12" text-anchor="middle">识别 · 评估 · 降低不确定性</text>
+  <text x="600" y="396" fill="#c7b9a4" font-size="11" text-anchor="middle">每一轮都重新评估</text>
+
+  <!-- Six stations -->
+  <g>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="220" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">01 确定目标与约束</text>
+    <text x="220" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">本轮要验证什么、限制是什么</text>
+  </g>
+  <g>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">02 识别风险</text>
+    <text x="600" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">技术、需求、性能与安全风险</text>
+  </g>
+  <g>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">03 评估方案</text>
+    <text x="980" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">原型、仿真、采购或规避</text>
+  </g>
+  <g>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">04 开发并验证原型</text>
+    <text x="980" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">用最小成本换取真实证据</text>
+  </g>
+  <g>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">05 评审与测试</text>
+    <text x="600" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">风险真的下降了吗</text>
+  </g>
+  <g>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="220" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">06 规划下一轮</text>
+    <text x="220" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">继续、调整范围或停止投入</text>
+  </g>
+
+  <rect x="72" y="610" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="643" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">螺旋模型的测试重点：每一轮都验证风险假设，而不是等项目最后才集中测试。</text>
+</svg>

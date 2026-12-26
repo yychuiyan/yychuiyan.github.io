@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .m { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="620" fill="#ffffff"/>
+
+  <text x="500" y="46" text-anchor="middle" class="t" font-size="22" font-weight="700" fill="#2c2416">外连接里，ON 和 WHERE 完全不是一回事</text>
+  <text x="500" y="73" text-anchor="middle" class="t" font-size="13" fill="#8a7b66">需求：保留所有部门，只匹配薪资大于 13000 的员工</text>
+
+  <!-- 左：ON -->
+  <rect x="40" y="105" width="440" height="440" rx="16" fill="#ffffff" stroke="#2e9e5b" stroke-width="2"/>
+  <circle cx="68" cy="136" r="13" fill="#2e9e5b"/>
+  <text x="68" y="141" text-anchor="middle" class="t" font-size="13" font-weight="700" fill="#ffffff">✓</text>
+  <text x="92" y="142" class="t" font-size="17" font-weight="700" fill="#2c2416">条件写在 ON</text>
+  <rect x="362" y="122" width="92" height="26" rx="13" fill="#e8f5ec"/>
+  <text x="408" y="140" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#2e9e5b">推荐</text>
+
+  <rect x="60" y="162" width="400" height="100" rx="10" fill="#2c2416"/>
+  <text x="78" y="190" class="m" font-size="12.5" fill="#f3e3c8">LEFT JOIN employees e</text>
+  <text x="78" y="212" class="m" font-size="12.5" fill="#f3e3c8">  ON e.dept_id = d.dept_id</text>
+  <text x="78" y="234" class="m" font-size="12.5" fill="#f0a35e"> AND e.salary &gt; 13000</text>
+
+  <rect x="60" y="282" width="400" height="170" rx="10" fill="#fbfaf7" stroke="#eee2d2"/>
+  <text x="80" y="308" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <text x="250" y="308" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <line x1="60" y1="320" x2="460" y2="320" stroke="#eee2d2"/>
+  <text x="80" y="345" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="250" y="345" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="80" y="374" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="250" y="374" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="80" y="403" class="t" font-size="13" fill="#2c2416">测试部</text>
+  <text x="250" y="403" class="t" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+  <text x="80" y="432" class="t" font-size="13" fill="#2c2416">运维部</text>
+  <text x="250" y="432" class="t" font-size="13" font-style="italic" fill="#a08968">NULL</text>
+
+  <text x="60" y="482" class="t" font-size="13" font-weight="700" fill="#2e9e5b">没有匹配员工的部门仍然保留 ✓</text>
+  <text x="60" y="508" class="t" font-size="12" fill="#8a7b66">ON 只负责「怎么匹配」，不影响左表行的去留。</text>
+
+  <!-- 右：WHERE -->
+  <rect x="520" y="105" width="440" height="440" rx="16" fill="#ffffff" stroke="#d64545" stroke-width="2"/>
+  <circle cx="548" cy="136" r="13" fill="#d64545"/>
+  <text x="548" y="141" text-anchor="middle" class="t" font-size="13" font-weight="700" fill="#ffffff">✗</text>
+  <text x="572" y="142" class="t" font-size="17" font-weight="700" fill="#2c2416">条件写在 WHERE</text>
+  <rect x="842" y="122" width="92" height="26" rx="13" fill="#fbeaea"/>
+  <text x="888" y="140" text-anchor="middle" class="t" font-size="12" font-weight="700" fill="#d64545">错误</text>
+
+  <rect x="540" y="162" width="400" height="100" rx="10" fill="#2c2416"/>
+  <text x="558" y="190" class="m" font-size="12.5" fill="#f3e3c8">LEFT JOIN employees e</text>
+  <text x="558" y="212" class="m" font-size="12.5" fill="#f3e3c8">  ON e.dept_id = d.dept_id</text>
+  <text x="558" y="234" class="m" font-size="12.5" fill="#ff8a80">WHERE e.salary &gt; 13000</text>
+
+  <rect x="540" y="282" width="400" height="170" rx="10" fill="#fbfaf7" stroke="#eee2d2"/>
+  <text x="560" y="308" class="m" font-size="12" fill="#8a7b66">dept_name</text>
+  <text x="730" y="308" class="m" font-size="12" fill="#8a7b66">emp_name</text>
+  <line x1="540" y1="320" x2="940" y2="320" stroke="#eee2d2"/>
+  <text x="560" y="345" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="730" y="345" class="t" font-size="13" fill="#2c2416">张三</text>
+  <text x="560" y="374" class="t" font-size="13" fill="#2c2416">研发部</text>
+  <text x="730" y="374" class="t" font-size="13" fill="#2c2416">李四</text>
+  <text x="560" y="414" class="t" font-size="12.5" font-style="italic" fill="#d64545">测试部、运维部被 WHERE 过滤掉了</text>
+
+  <text x="540" y="482" class="t" font-size="13" font-weight="700" fill="#d64545">外连接退化成了内连接 ✗</text>
+  <text x="540" y="508" class="t" font-size="12" fill="#8a7b66">WHERE 会把右表为 NULL 的行剔除，左表就留不全了。</text>
+
+  <text x="500" y="588" text-anchor="middle" class="t" font-size="13" fill="#8a5a2b">记住：ON 决定「怎么匹配」，WHERE 决定「匹配完留下什么」。</text>
+</svg>

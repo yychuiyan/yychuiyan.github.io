@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="waterfall-model-title waterfall-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="waterfall-model-title">瀑布模型：按阶段顺序逐级推进</title>
+  <desc id="waterfall-model-desc">需求分析、系统设计、编码实现、集成测试和验收发布依次向下推进，反馈周期较长，越靠后发现缺陷返工成本越高。</desc>
+  <defs>
+    <marker id="waterfall-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,2.7 0,6" fill="#7a6850"/></marker>
+    <marker id="waterfall-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,2.7 0,6" fill="#a94a08"/></marker>
+    <marker id="waterfall-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · WATERFALL</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">瀑布模型：阶段清晰，但反馈靠后</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">上一阶段基本完成后再进入下一阶段，适合需求稳定、强调阶段产物的项目。</text>
+
+  <!-- Downstream arrows -->
+  <path d="M248 202 H358 Q366 202 366 210 V252" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#waterfall-arrow)"/>
+  <path d="M454 290 H564 Q572 290 572 298 V340" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#waterfall-arrow)"/>
+  <path d="M660 378 H770 Q778 378 778 386 V428" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#waterfall-arrow)"/>
+  <path d="M866 466 H976 Q984 466 984 474 V516" fill="none" stroke="#7a6850" stroke-width="1.8" marker-end="url(#waterfall-arrow)"/>
+
+  <!-- Five stages -->
+  <g>
+    <rect x="72" y="164" width="176" height="76" rx="8" fill="#ffffff"/>
+    <rect x="72" y="164" width="176" height="76" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="160" y="196" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">需求分析</text>
+    <text x="160" y="220" fill="#6b5a43" font-size="12" text-anchor="middle">需求与范围冻结</text>
+  </g>
+  <g>
+    <rect x="278" y="252" width="176" height="76" rx="8" fill="#ffffff"/>
+    <rect x="278" y="252" width="176" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="366" y="284" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">系统设计</text>
+    <text x="366" y="308" fill="#6b5a43" font-size="12" text-anchor="middle">架构、接口与数据</text>
+  </g>
+  <g>
+    <rect x="484" y="340" width="176" height="76" rx="8" fill="#ffffff"/>
+    <rect x="484" y="340" width="176" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="572" y="372" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">编码实现</text>
+    <text x="572" y="396" fill="#6b5a43" font-size="12" text-anchor="middle">完成开发与自测</text>
+  </g>
+  <g>
+    <rect x="690" y="428" width="176" height="76" rx="8" fill="#ffffff"/>
+    <rect x="690" y="428" width="176" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="778" y="460" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">集成测试</text>
+    <text x="778" y="484" fill="#6b5a43" font-size="12" text-anchor="middle">集中发现系统问题</text>
+  </g>
+  <g>
+    <rect x="896" y="516" width="176" height="76" rx="8" fill="#ffffff"/>
+    <rect x="896" y="516" width="176" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="984" y="548" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">验收发布</text>
+    <text x="984" y="572" fill="#6b5a43" font-size="12" text-anchor="middle">业务确认后上线</text>
+  </g>
+
+  <!-- Feedback risk band -->
+  <rect x="72" y="626" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="659" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">越晚发现需求或设计问题，影响的范围越大，返工路径也越长。</text>
+</svg>

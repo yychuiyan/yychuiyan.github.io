@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="agile-model-title agile-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="agile-model-title">敏捷模型：短周期闭环持续交付可工作的软件</title>
+  <desc id="agile-model-desc">产品待办、迭代计划、设计开发测试、集成演示、发布增量和回顾改进形成短周期循环，反馈进入下一轮规划。</desc>
+  <defs>
+    <marker id="agile-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="agile-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="agile-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · AGILE</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">敏捷模型：短周期、持续反馈、交付可工作的软件</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">测试不应等到迭代结束才出现，而是贯穿计划、开发、集成、演示和回顾。</text>
+
+  <!-- Clockwise loop -->
+  <line x1="350" y1="208" x2="470" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+  <line x1="730" y1="208" x2="850" y2="208" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+  <line x1="990" y1="246" x2="990" y2="472" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+  <line x1="870" y1="510" x2="730" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+  <line x1="470" y1="510" x2="350" y2="510" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+  <line x1="220" y1="472" x2="220" y2="246" stroke="#7a6850" stroke-width="1.8" marker-end="url(#agile-arrow)"/>
+
+  <!-- Center principle -->
+  <text x="600" y="340" fill="#a94a08" font-size="12" font-weight="600" letter-spacing="1.4" text-anchor="middle">SHORT FEEDBACK LOOP</text>
+  <text x="600" y="374" fill="#2c2416" font-size="22" font-weight="600" text-anchor="middle">每个迭代都交付一个可验证增量</text>
+  <text x="600" y="402" fill="#6b5a43" font-size="13" text-anchor="middle">需求、代码、测试和业务反馈保持在同一节奏里。</text>
+
+  <!-- Top row -->
+  <g>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="220" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">产品待办</text>
+    <text x="220" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">按业务价值与风险排序</text>
+  </g>
+  <g>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">迭代计划</text>
+    <text x="600" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">确定本轮目标与验收条件</text>
+  </g>
+  <g>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="170" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="200" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">设计 · 开发 · 测试</text>
+    <text x="980" y="222" fill="#6b5a43" font-size="11" text-anchor="middle">跨角色同步完成小增量</text>
+  </g>
+
+  <!-- Bottom row, right to left -->
+  <g>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="850" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="980" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">集成与演示</text>
+    <text x="980" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">自动化回归 + 业务演示</text>
+  </g>
+  <g>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="470" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">发布增量</text>
+    <text x="600" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">可部署、可观察、可回滚</text>
+  </g>
+  <g>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff"/>
+    <rect x="90" y="472" width="260" height="76" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="220" y="502" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">回顾改进</text>
+    <text x="220" y="524" fill="#6b5a43" font-size="11" text-anchor="middle">反馈、缺陷与经验进入下一轮</text>
+  </g>
+
+  <rect x="72" y="610" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="643" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">敏捷强调快反馈，但每次发布仍需要自动化、探索性测试、验收和质量门禁共同支撑。</text>
+</svg>
