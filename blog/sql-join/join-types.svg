@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="790" viewBox="0 0 1000 790">
+  <defs>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .m { font-family: "SF Mono", Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="790" fill="#ffffff"/>
+
+  <text x="500" y="46" text-anchor="middle" class="t" font-size="22" font-weight="700" fill="#2c2416">四种 JOIN，到底保留哪些行？</text>
+  <text x="500" y="73" text-anchor="middle" class="t" font-size="13" fill="#8a7b66">左圈是员工，右圈是部门，重叠部分表示能匹配上的行</text>
+
+  <!-- INNER -->
+  <rect x="40" y="105" width="440" height="280" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <text x="64" y="140" class="t" font-size="18" font-weight="700" fill="#2c2416">INNER JOIN</text>
+  <text x="64" y="164" class="t" font-size="12" fill="#8a7b66">只保留两边都能对上的行</text>
+  <g transform="translate(130,265)">
+    <circle cx="-29" cy="0" r="58" fill="#ffffff" stroke="#c9b79c" stroke-width="1.5"/>
+    <circle cx="29" cy="0" r="58" fill="#ffffff" stroke="#c9b79c" stroke-width="1.5"/>
+    <path d="M0 -50.23 A58 58 0 0 1 0 50.23 A58 58 0 0 1 0 -50.23 Z" fill="#f0932b" opacity="0.9"/>
+    <text x="-29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">A</text>
+    <text x="29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">B</text>
+  </g>
+  <text x="246" y="226" class="t" font-size="15" font-weight="700" fill="#e67e22">结果：3 行</text>
+  <text x="246" y="252" class="t" font-size="12" fill="#2c2416">张三、李四、王五</text>
+  <text x="246" y="276" class="t" font-size="12" fill="#a08968">赵六、运维部被排除</text>
+  <text x="64" y="362" class="m" font-size="12" fill="#8a7b66">INNER JOIN ... ON</text>
+
+  <!-- LEFT -->
+  <rect x="520" y="105" width="440" height="280" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <text x="544" y="140" class="t" font-size="18" font-weight="700" fill="#2c2416">LEFT JOIN</text>
+  <text x="544" y="164" class="t" font-size="12" fill="#8a7b66">左表全部保留，右表匹配不上补 NULL</text>
+  <g transform="translate(610,265)">
+    <circle cx="29" cy="0" r="58" fill="#ffffff" stroke="#c9b79c" stroke-width="1.5"/>
+    <circle cx="-29" cy="0" r="58" fill="#bfdbfe" stroke="#3b82f6" stroke-width="1.5"/>
+    <path d="M0 -50.23 A58 58 0 0 1 0 50.23 A58 58 0 0 1 0 -50.23 Z" fill="#3b82f6" opacity="0.85"/>
+    <text x="-29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">A</text>
+    <text x="29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">B</text>
+  </g>
+  <text x="726" y="226" class="t" font-size="15" font-weight="700" fill="#3b82f6">结果：4 行</text>
+  <text x="726" y="252" class="t" font-size="12" fill="#2c2416">张三、李四、王五、赵六</text>
+  <text x="726" y="276" class="t" font-size="12" fill="#a08968">运维部被排除</text>
+  <text x="544" y="362" class="m" font-size="12" fill="#8a7b66">LEFT JOIN ... ON</text>
+
+  <!-- RIGHT -->
+  <rect x="40" y="405" width="440" height="280" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <text x="64" y="440" class="t" font-size="18" font-weight="700" fill="#2c2416">RIGHT JOIN</text>
+  <text x="64" y="464" class="t" font-size="12" fill="#8a7b66">右表全部保留，左表匹配不上补 NULL</text>
+  <g transform="translate(130,565)">
+    <circle cx="-29" cy="0" r="58" fill="#ffffff" stroke="#c9b79c" stroke-width="1.5"/>
+    <circle cx="29" cy="0" r="58" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+    <path d="M0 -50.23 A58 58 0 0 1 0 50.23 A58 58 0 0 1 0 -50.23 Z" fill="#16a34a" opacity="0.85"/>
+    <text x="-29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">A</text>
+    <text x="29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">B</text>
+  </g>
+  <text x="246" y="526" class="t" font-size="15" font-weight="700" fill="#16a34a">结果：4 行</text>
+  <text x="246" y="552" class="t" font-size="12" fill="#2c2416">张三、李四、王五 + 运维部</text>
+  <text x="246" y="576" class="t" font-size="12" fill="#a08968">赵六被排除</text>
+  <text x="64" y="662" class="m" font-size="12" fill="#8a7b66">RIGHT JOIN ... ON</text>
+
+  <!-- FULL -->
+  <rect x="520" y="405" width="440" height="280" rx="16" fill="#ffffff" stroke="#e5d9c8" stroke-width="1.5"/>
+  <text x="544" y="440" class="t" font-size="18" font-weight="700" fill="#2c2416">FULL OUTER JOIN</text>
+  <text x="544" y="464" class="t" font-size="12" fill="#8a7b66">两边都保留，缺哪边就补 NULL</text>
+  <g transform="translate(610,565)">
+    <circle cx="-29" cy="0" r="58" fill="#e9d5ff" stroke="#8e44ad" stroke-width="1.5"/>
+    <circle cx="29" cy="0" r="58" fill="#e9d5ff" stroke="#8e44ad" stroke-width="1.5"/>
+    <path d="M0 -50.23 A58 58 0 0 1 0 50.23 A58 58 0 0 1 0 -50.23 Z" fill="#8e44ad" opacity="0.8"/>
+    <text x="-29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">A</text>
+    <text x="29" y="-72" text-anchor="middle" class="m" font-size="12" fill="#a08968">B</text>
+  </g>
+  <text x="726" y="526" class="t" font-size="15" font-weight="700" fill="#8e44ad">结果：5 行</text>
+  <text x="726" y="552" class="t" font-size="12" fill="#2c2416">匹配 3 行 + 赵六 + 运维部</text>
+  <text x="726" y="576" class="t" font-size="12" fill="#a08968">没有任何行被丢弃</text>
+  <text x="544" y="662" class="m" font-size="12" fill="#8a7b66">FULL OUTER JOIN ... ON</text>
+
+  <rect x="200" y="712" width="600" height="44" rx="10" fill="#fff6ea"/>
+  <text x="500" y="739" text-anchor="middle" class="t" font-size="13" fill="#8a5a2b">CROSS JOIN 不做匹配，直接两两组合：4 个员工 × 3 个部门 = 12 行</text>
+</svg>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="testing-first-title testing-first-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="testing-first-title">TDD、ATDD 与 BDD：站在不同层次的测试先行方法</title>
+  <desc id="testing-first-desc">TDD 从失败单元测试到最小实现和重构，ATDD 从验收实例到共同实现和自动验收，BDD 从业务行为描述到实现与结果验证。</desc>
+  <defs>
+    <marker id="testing-first-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="testing-first-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="testing-first-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">TESTING METHODS · TDD / ATDD / BDD</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">TDD、ATDD 与 BDD：测试先行的三个不同层次</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">它们不是三套生命周期模型，而是把测试、验收或业务行为提前到实现之前。</text>
+
+  <!-- TDD lane -->
+  <text x="64" y="178" fill="#a94a08" font-size="12" font-weight="600" letter-spacing="1.2">TDD · 单元级</text>
+  <line x1="410" y1="212" x2="480" y2="212" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <line x1="720" y1="212" x2="790" y2="212" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <g>
+    <rect x="170" y="176" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="170" y="176" width="240" height="72" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="290" y="207" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">先写失败测试</text>
+    <text x="290" y="228" fill="#6b5a43" font-size="11" text-anchor="middle">明确一个最小行为</text>
+  </g>
+  <g>
+    <rect x="480" y="176" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="480" y="176" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="207" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">最小实现让测试通过</text>
+    <text x="600" y="228" fill="#6b5a43" font-size="11" text-anchor="middle">只做当前证明必要的事</text>
+  </g>
+  <g>
+    <rect x="790" y="176" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="790" y="176" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="910" y="207" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">重构并保持通过</text>
+    <text x="910" y="228" fill="#6b5a43" font-size="11" text-anchor="middle">持续改善代码结构</text>
+  </g>
+
+  <!-- ATDD lane -->
+  <text x="64" y="330" fill="#a94a08" font-size="12" font-weight="600" letter-spacing="1.2">ATDD · 验收级</text>
+  <line x1="410" y1="364" x2="480" y2="364" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <line x1="720" y1="364" x2="790" y2="364" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <g>
+    <rect x="170" y="328" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="170" y="328" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="290" y="359" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">明确验收实例</text>
+    <text x="290" y="380" fill="#6b5a43" font-size="11" text-anchor="middle">业务、开发、测试共同确认</text>
+  </g>
+  <g>
+    <rect x="480" y="328" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="480" y="328" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="359" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">围绕验收条件实现</text>
+    <text x="600" y="380" fill="#6b5a43" font-size="11" text-anchor="middle">开发与验收标准同步</text>
+  </g>
+  <g>
+    <rect x="790" y="328" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="790" y="328" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="910" y="359" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">自动验收验证</text>
+    <text x="910" y="380" fill="#6b5a43" font-size="11" text-anchor="middle">证明交付满足业务目标</text>
+  </g>
+
+  <!-- BDD lane -->
+  <text x="64" y="482" fill="#a94a08" font-size="12" font-weight="600" letter-spacing="1.2">BDD · 行为级</text>
+  <line x1="410" y1="516" x2="480" y2="516" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <line x1="720" y1="516" x2="790" y2="516" stroke="#7a6850" stroke-width="1.7" marker-end="url(#testing-first-arrow)"/>
+  <g>
+    <rect x="170" y="480" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="170" y="480" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="290" y="505" fill="#2c2416" font-size="15" font-weight="600" text-anchor="middle">Given · When · Then</text>
+    <text x="290" y="529" fill="#6b5a43" font-size="11" text-anchor="middle">用业务语言描述行为</text>
+  </g>
+  <g>
+    <rect x="480" y="480" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="480" y="480" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="600" y="511" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">实现目标行为</text>
+    <text x="600" y="532" fill="#6b5a43" font-size="11" text-anchor="middle">业务、开发、测试共享理解</text>
+  </g>
+  <g>
+    <rect x="790" y="480" width="240" height="72" rx="8" fill="#ffffff"/>
+    <rect x="790" y="480" width="240" height="72" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="910" y="511" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">验证业务结果</text>
+    <text x="910" y="532" fill="#6b5a43" font-size="11" text-anchor="middle">行为示例成为自动化依据</text>
+  </g>
+
+  <rect x="72" y="614" width="1056" height="54" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="646" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">TDD 更靠代码内部，ATDD 更靠业务验收，BDD 更靠可沟通的业务行为；它们可以组合使用。</text>
+</svg>

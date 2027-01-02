@@ -1,0 +1,1 @@
+function a(r,n){const t=Math.max(1,Math.trunc(r)),i=Math.min(t,Math.max(1,Math.trunc(n)));return t<=8?Array.from({length:t},(l,e)=>e+1):i<=4?[1,2,3,4,5,"ellipsis-right",t]:i>=t-3?[1,"ellipsis-left",t-4,t-3,t-2,t-1,t]:[1,"ellipsis-left",i-1,i,i+1,"ellipsis-right",t]}export{a as b};

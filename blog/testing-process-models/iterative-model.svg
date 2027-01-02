@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="iterative-model-title iterative-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="iterative-model-title">迭代模型：每一轮都交付可运行版本并持续反馈</title>
+  <desc id="iterative-model-desc">需求澄清、设计开发、验证评审和反馈调整形成循环，每一轮都产生可运行的版本基线，再进入下一轮完善。</desc>
+  <defs>
+    <marker id="iterative-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="iterative-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="iterative-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · ITERATIVE</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">迭代模型：一轮一轮地把产品做完整</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">每一轮都经历完整的小生命周期，并留下一个可运行、可验证、可反馈的版本。</text>
+
+  <!-- Cycle connectors -->
+  <line x1="340" y1="222" x2="860" y2="222" stroke="#7a6850" stroke-width="1.8" marker-end="url(#iterative-arrow)"/>
+  <line x1="970" y1="264" x2="970" y2="480" stroke="#7a6850" stroke-width="1.8" marker-end="url(#iterative-arrow)"/>
+  <line x1="860" y1="522" x2="340" y2="522" stroke="#7a6850" stroke-width="1.8" marker-end="url(#iterative-arrow)"/>
+  <line x1="230" y1="480" x2="230" y2="264" stroke="#7a6850" stroke-width="1.8" marker-end="url(#iterative-arrow)"/>
+
+  <!-- Center statement -->
+  <text x="600" y="342" fill="#a94a08" font-size="12" font-weight="600" letter-spacing="1.4" text-anchor="middle">ONE ITERATION</text>
+  <text x="600" y="376" fill="#2c2416" font-size="22" font-weight="600" text-anchor="middle">一次迭代 = 一次小闭环</text>
+  <text x="600" y="404" fill="#6b5a43" font-size="13" text-anchor="middle">不是“做一半”，而是每一轮都端到端跑通。</text>
+
+  <!-- Stages -->
+  <g>
+    <rect x="120" y="180" width="220" height="84" rx="8" fill="#ffffff"/>
+    <rect x="120" y="180" width="220" height="84" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="230" y="214" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">需求澄清</text>
+    <text x="230" y="239" fill="#6b5a43" font-size="12" text-anchor="middle">这一轮先解决什么问题</text>
+  </g>
+  <g>
+    <rect x="860" y="180" width="220" height="84" rx="8" fill="#ffffff"/>
+    <rect x="860" y="180" width="220" height="84" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="970" y="214" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">设计开发</text>
+    <text x="970" y="239" fill="#6b5a43" font-size="12" text-anchor="middle">测试同步设计小增量</text>
+  </g>
+  <g>
+    <rect x="860" y="480" width="220" height="84" rx="8" fill="#ffffff"/>
+    <rect x="860" y="480" width="220" height="84" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="970" y="514" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">验证评审</text>
+    <text x="970" y="539" fill="#6b5a43" font-size="12" text-anchor="middle">演示、测试、业务反馈</text>
+  </g>
+  <g>
+    <rect x="120" y="480" width="220" height="84" rx="8" fill="#ffffff"/>
+    <rect x="120" y="480" width="220" height="84" rx="8" fill="#ffffff" stroke="#d7cbb9" stroke-width="1.2"/>
+    <text x="230" y="514" fill="#2c2416" font-size="17" font-weight="600" text-anchor="middle">反馈调整</text>
+    <text x="230" y="539" fill="#6b5a43" font-size="12" text-anchor="middle">把新认识带回下一轮</text>
+  </g>
+
+  <!-- Version rail -->
+  <rect x="72" y="612" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="645" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">版本 v0.1  →  版本 v0.2  →  版本 v0.3  →  ……  →  持续逼近目标</text>
+</svg>

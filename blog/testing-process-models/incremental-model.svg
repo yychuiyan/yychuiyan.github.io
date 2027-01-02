@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="incremental-model-title incremental-model-desc" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',sans-serif">
+  <title id="incremental-model-title">增量模型：每个增量都在已有功能上增加完整能力</title>
+  <desc id="incremental-model-desc">第一个增量交付用户与登录，第二个增量在其基础上增加商品与订单，第三个增量继续增加支付与退款，每次交付都包含新增功能和回归验证。</desc>
+  <defs>
+    <marker id="incremental-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#7a6850"/></marker>
+    <marker id="incremental-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a94a08"/></marker>
+    <marker id="incremental-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0,0 8,3 0,6" fill="#a58d6e"/></marker>
+  </defs>
+
+  <rect width="1200" height="720" fill="#ffffff"/>
+  <text x="64" y="42" fill="#a94a08" font-size="11" font-weight="600" letter-spacing="2">PROCESS MODEL · INCREMENTAL</text>
+  <text x="64" y="78" fill="#2c2416" font-size="28" font-weight="600">增量模型：每次交付一个完整功能块，再向上累加</text>
+  <text x="64" y="106" fill="#6b5a43" font-size="14">后一增量不是重做，而是在已验证的功能基础上继续增加新的完整能力。</text>
+
+  <!-- Increment growth arrows -->
+  <line x1="244" y1="242" x2="244" y2="312" stroke="#7a6850" stroke-width="1.8" marker-end="url(#incremental-arrow)"/>
+  <line x1="244" y1="378" x2="244" y2="448" stroke="#7a6850" stroke-width="1.8" marker-end="url(#incremental-arrow)"/>
+
+  <!-- Increment 1 -->
+  <text x="72" y="200" fill="#8a7b66" font-size="11" font-weight="600" letter-spacing="1">增量 01</text>
+  <g>
+    <rect x="170" y="176" width="430" height="66" rx="8" fill="#ffffff"/>
+    <rect x="170" y="176" width="260" height="66" rx="8" fill="#ffffff" stroke="#a94a08" stroke-width="1.8"/>
+    <text x="300" y="205" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">用户与登录</text>
+    <text x="300" y="226" fill="#6b5a43" font-size="11" text-anchor="middle">基础账号能力</text>
+  </g>
+  <text x="650" y="205" fill="#2c2416" font-size="13" font-weight="600">首个可交付版本 v0.1</text>
+  <text x="650" y="226" fill="#6b5a43" font-size="11">新增测试 + 冒烟回归</text>
+
+  <!-- Increment 2 -->
+  <text x="72" y="336" fill="#8a7b66" font-size="11" font-weight="600" letter-spacing="1">增量 02</text>
+  <g>
+    <rect x="170" y="312" width="600" height="66" rx="8" fill="#ffffff"/>
+    <rect x="170" y="312" width="260" height="66" rx="8" fill="#f4eee4" stroke="#d7cbb9" stroke-width="1.2"/>
+    <rect x="430" y="312" width="340" height="66" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="300" y="350" fill="#6b5a43" font-size="12" text-anchor="middle">上一增量</text>
+    <text x="600" y="341" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">商品与订单</text>
+    <text x="600" y="362" fill="#6b5a43" font-size="11" text-anchor="middle">在已有账号体系上增加购物流程</text>
+  </g>
+  <text x="794" y="341" fill="#2c2416" font-size="13" font-weight="600">版本 v0.2</text>
+  <text x="794" y="362" fill="#6b5a43" font-size="11">新增集成 + 全量回归</text>
+
+  <!-- Increment 3 -->
+  <text x="72" y="472" fill="#8a7b66" font-size="11" font-weight="600" letter-spacing="1">增量 03</text>
+  <g>
+    <rect x="170" y="448" width="840" height="66" rx="8" fill="#ffffff"/>
+    <rect x="170" y="448" width="600" height="66" rx="8" fill="#f4eee4" stroke="#d7cbb9" stroke-width="1.2"/>
+    <rect x="770" y="448" width="240" height="66" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.6"/>
+    <text x="470" y="486" fill="#6b5a43" font-size="12" text-anchor="middle">已有能力保持不变</text>
+    <text x="890" y="477" fill="#2c2416" font-size="16" font-weight="600" text-anchor="middle">支付与退款</text>
+    <text x="890" y="498" fill="#6b5a43" font-size="11" text-anchor="middle">增加交易闭环</text>
+  </g>
+  <text x="1028" y="477" fill="#2c2416" font-size="13" font-weight="600">v1.0</text>
+  <text x="1028" y="498" fill="#6b5a43" font-size="11">端到端 + 验收</text>
+
+  <rect x="72" y="612" width="1056" height="56" rx="8" fill="#fdf1df" stroke="#ead4b3"/>
+  <text x="600" y="645" fill="#2c2416" font-size="14" font-weight="600" text-anchor="middle">每个增量都要单独验证新增能力，同时回归已有功能，防止“加一个功能、坏两个旧功能”。</text>
+</svg>
